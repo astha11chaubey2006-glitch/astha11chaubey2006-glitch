@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>👋 Hi, I'm Astha Chaubey<br>🎓 BCA 2nd Year Student | Aspiring Software Developer<br>💻 Passionate about Java, C++, Python, Web Development and Software Development<br>🚀 Currently learning, building projects and improving my problem-solving skills<br>🌱 Exploring Open Source, AI/ML and Full-Stack Development<br>📌 Interested in internships, hackathons and collaborative projects
+<br>👋 Hi, I'm Astha Chaubey<br>🎓 BCA 3rd Year Student | Aspiring Software Developer<br>💻 Passionate about Java, C++, Python, Web Development and Software Development<br>🚀 Currently learning, building projects and improving my problem-solving skills<br>🌱 Exploring Open Source, AI/ML and Full-Stack Development<br>📌 Interested in internships, hackathons and collaborative projects
 
 
 ## 🌐 Socials:
